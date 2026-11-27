@@ -1,34 +1,66 @@
 ## Hi there 👋
 
-ABOUT ME
 
-Digital Engineering student at Narxoz University.
-- Interested in Data Engineering and Data Infrastructure
-- Building ETL/ELT pipelines
-- Working with SQL, Python and PostgreSQL
-- Exploring cloud data platforms and distributed systems
-  
-  TECH STACK
+const akim = {
+  pronouns: "He" | "Him",
 
-<h3>Languages & Data Processing</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
+  education: "Digital Engineering @ Narxoz University",
 
-<h3>Databases</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
-</p>
+  code: ["Python", "SQL", "Java"],
 
-<h3>Tools & Infrastructure</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,aws,git,linux" />
-</p>
+  askMeAbout: [
+    "data engineering",
+    "databases",
+    "backend development",
+    "cloud technologies"
+  ],
 
+  technologies: {
+    dataProcessing: [
+      "Python",
+      "Pandas",
+      "Jupyter Notebook"
+    ],
 
+    databases: [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "SQLite"
+    ],
 
-FEATURED PROJECTS
-- YouTube Data Engineering Pipeline
-- E-commerce Sales Analysis
-- PostgreSQL Replication
-- Cloud Data Infrastructure
+    dataEngineering: [
+      "ETL / ELT",
+      "Data Pipelines",
+      "SQL"
+    ],
+
+    cloud: [
+      "AWS",
+      "Docker"
+    ],
+
+    tools: [
+      "Git",
+      "Linux",
+      "Power BI"
+    ]
+  },
+
+  architecture: [
+    "ETL Pipelines",
+    "Data Warehousing",
+    "Relational Databases"
+  ],
+
+  currentlyLearning: [
+    "Advanced Python",
+    "Apache Airflow",
+    "Apache Spark"
+  ],
+
+  currentProject: "Building a YouTube Data Pipeline",
+
+  funFact: "SELECT * FROM life WHERE happiness = true;"
+};
+
