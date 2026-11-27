@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-
 const akim = {
   pronouns: "He" | "Him",
 
@@ -63,4 +62,5 @@ const akim = {
 
   funFact: "SELECT * FROM life WHERE happiness = true;"
 };
+
 
