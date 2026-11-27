@@ -1,6 +1,7 @@
+
 ## Hi there 👋
 
-
+```javascript
 const akim = {
   pronouns: "He/Him",
   education: "Digital Engineering @ Narxoz University",
@@ -38,5 +39,4 @@ const akim = {
 
   funFact: "SELECT * FROM life WHERE happiness = true;"
 };
-
-
+```
