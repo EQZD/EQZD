@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-const akim = {
-  pronouns: "He" | "Him",
 
+const akim = {
+  pronouns: "He/Him",
   education: "Digital Engineering @ Narxoz University",
 
   code: ["Python", "SQL", "Java"],
@@ -15,35 +15,11 @@ const akim = {
   ],
 
   technologies: {
-    dataProcessing: [
-      "Python",
-      "Pandas",
-      "Jupyter Notebook"
-    ],
-
-    databases: [
-      "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "SQLite"
-    ],
-
-    dataEngineering: [
-      "ETL / ELT",
-      "Data Pipelines",
-      "SQL"
-    ],
-
-    cloud: [
-      "AWS",
-      "Docker"
-    ],
-
-    tools: [
-      "Git",
-      "Linux",
-      "Power BI"
-    ]
+    dataProcessing: ["Python", "Pandas", "Jupyter"],
+    databases: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
+    dataEngineering: ["ETL/ELT", "Data Pipelines"],
+    cloud: ["AWS", "Docker"],
+    tools: ["Git", "Linux", "Power BI"]
   },
 
   architecture: [
@@ -58,7 +34,7 @@ const akim = {
     "Apache Spark"
   ],
 
-  currentProject: "Building a YouTube Data Pipeline",
+  currentProject: "YouTube Data Engineering Pipeline",
 
   funFact: "SELECT * FROM life WHERE happiness = true;"
 };
