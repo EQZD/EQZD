@@ -9,29 +9,22 @@ Digital Engineering student at Narxoz University.
 - Exploring cloud data platforms and distributed systems
   
   TECH STACK
-LANGUAGES & DATA PROCESSING
-Python
-SQL
-Pandas
-NumPy
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,docker,aws" />
+<h3>Languages & Data Processing</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-DATABASES & STORAGE
-PostgreSQL
-MySQL
-MongoDB
-SQLite
+<h3>Databases</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+</p>
 
-DATA ENGINEERING & TOOLS
-ETL/ELT
-Docker
-AWS
-Git
-Jupyter Notebook
-Power BI
+<h3>Tools & Infrastructure</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,linux" />
+</p>
+
 
 
 FEATURED PROJECTS
