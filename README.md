@@ -1,16 +1,37 @@
 ## Hi there 👋
 
-<!--
-**EQZD/EQZD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ABOUT ME
 
-Here are some ideas to get you started:
+Digital Engineering student at Narxoz University.
+- Interested in Data Engineering and Data Infrastructure
+- Building ETL/ELT pipelines
+- Working with SQL, Python and PostgreSQL
+- Exploring cloud data platforms and distributed systems
+  
+  TECH STACK
+LANGUAGES & DATA PROCESSING
+Python
+SQL
+Pandas
+NumPy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+DATABASES & STORAGE
+PostgreSQL
+MySQL
+MongoDB
+SQLite
+
+DATA ENGINEERING & TOOLS
+ETL/ELT
+Docker
+AWS
+Git
+Jupyter Notebook
+Power BI
+
+
+FEATURED PROJECTS
+- YouTube Data Engineering Pipeline
+- E-commerce Sales Analysis
+- PostgreSQL Replication
+- Cloud Data Infrastructure
