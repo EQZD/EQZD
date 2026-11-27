@@ -15,6 +15,10 @@ SQL
 Pandas
 NumPy
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,postgres,docker,aws" />
+</p>
+
 DATABASES & STORAGE
 PostgreSQL
 MySQL
