@@ -5,18 +5,21 @@
 const akim = {
   pronouns: "He/Him",
   education: "Digital Engineering @ Narxoz University",
+  email: "akimshakirov813@email.com",
 
   code: ["Python", "SQL", "Java"],
 
   askMeAbout: [
     "data engineering",
     "databases",
-    "backend development",
-    "cloud technologies"
+    "data analysis",
+    "data visualizations",
+    "sql"
   ],
 
   technologies: {
     dataProcessing: ["Python", "Pandas", "Jupyter"],
+    visualizatioon: ["seaborn", "matplotlib"],
     databases: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
     dataEngineering: ["ETL/ELT", "Data Pipelines"],
     cloud: ["AWS", "Docker"],
@@ -30,9 +33,11 @@ const akim = {
   ],
 
   currentlyLearning: [
+    "Excel"
     "Advanced Python",
     "Apache Airflow",
-    "Apache Spark"
+    "Apache Spark",
+    "A-B tests"
   ],
 
   currentProject: "YouTube Data Engineering Pipeline",
